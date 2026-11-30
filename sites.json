@@ -1,0 +1,911 @@
+{
+  "updated": "2026-11-29",
+  "categories": [
+    {
+      "id": "news",
+      "title": "CS2 news, esports and tournaments",
+      "intro": "Results, rankings, rosters and the official patch notes.",
+      "adult": false,
+      "nofollowDefault": false,
+      "items": [
+        {
+          "name": "HLTV.org",
+          "url": "https://www.hltv.org/",
+          "description": "The main hub for CS esports: news, live scores, world rankings, player ratings and forums.",
+          "use": "match results, rankings, Pick'Em"
+        },
+        {
+          "name": "Liquipedia Counter-Strike",
+          "url": "https://liquipedia.net/counterstrike/",
+          "description": "Community wiki with every tournament bracket, prize pool, roster and Major history.",
+          "use": "brackets and team histories"
+        },
+        {
+          "name": "Counter-Strike.net updates",
+          "url": "https://www.counter-strike.net/news/updates",
+          "description": "Valve's official release notes for every CS2 patch, season and map pool change.",
+          "use": "what changed in the last update"
+        },
+        {
+          "name": "BLAST.tv",
+          "url": "https://blast.tv/",
+          "description": "Broadcasts, schedules and news for BLAST tournaments.",
+          "use": "watching BLAST events"
+        },
+        {
+          "name": "Esports Charts",
+          "url": "https://escharts.com/",
+          "description": "Viewership numbers for every CS2 event: peak viewers and hours watched.",
+          "use": "how big an event really was"
+        },
+        {
+          "name": "GosuGamers",
+          "url": "https://www.gosugamers.net/counterstrike",
+          "description": "Match schedules, results and team rankings across tiers.",
+          "use": "tier-2 and regional matches"
+        },
+        {
+          "name": "EsportNow",
+          "url": "https://esportnow.gg/",
+          "description": "Esports news, match pages and tournament coverage.",
+          "use": "news roundups"
+        },
+        {
+          "name": "Majors.im",
+          "url": "https://majors.im/",
+          "description": "Simulates Major Swiss stages so you can test Pick'Em scenarios.",
+          "use": "Major Pick'Em planning"
+        },
+        {
+          "name": "HLTV Fantasy",
+          "url": "https://www.hltv.org/fantasy",
+          "description": "Draft pro players for each event and compete in global or private leagues.",
+          "use": "fantasy leagues with friends"
+        },
+        {
+          "name": "BO3.gg",
+          "url": "https://bo3.gg/",
+          "description": "Live scores, match stats, predictions and news.",
+          "use": "detailed match pages"
+        },
+        {
+          "name": "Dust2.us",
+          "url": "https://www.dust2.us/",
+          "description": "News and coverage focused on North American Counter-Strike.",
+          "use": "NA scene news"
+        },
+        {
+          "name": "esports.gg",
+          "url": "https://esports.gg/",
+          "description": "Features, interviews and coverage of big CS2 events.",
+          "use": "longer reads"
+        },
+        {
+          "name": "Strafe",
+          "url": "https://www.strafe.com/",
+          "description": "Live scores and schedules across esports, including CS2.",
+          "use": "match schedules on your phone"
+        },
+        {
+          "name": "Counter-Strike Wiki",
+          "url": "https://counterstrike.fandom.com/",
+          "description": "Fan wiki covering weapons, maps, mechanics and the game's history.",
+          "use": "game mechanics and trivia"
+        },
+        {
+          "name": "Pickr",
+          "url": "https://pickr.gg/",
+          "description": "Free-to-play esports prediction game for CS2 matches with virtual coins and leaderboards.",
+          "use": "free match predictions"
+        }
+      ],
+      "short": "News & esports"
+    },
+    {
+      "id": "simulators",
+      "title": "CS2 case opening simulators",
+      "intro": "Open cases for free with the real odds. No keys, no deposits, no risk: the best way to see how rare a knife actually is before you spend money.",
+      "adult": false,
+      "nofollowDefault": false,
+      "items": [
+        {
+          "name": "Oki.gg Case Simulator",
+          "url": "https://case.oki.gg/",
+          "description": "Free case opening with market prices, linked to a trade-up simulator.",
+          "use": "quick unboxing sessions"
+        },
+        {
+          "name": "CS2 Case Opening Simulator",
+          "url": "https://www.caseopeningsimulator.com/",
+          "description": "Free case opening with the published odds, an inventory and trade-ups.",
+          "use": "unboxing cases for free"
+        },
+        {
+          "name": "ConVars",
+          "url": "https://convars.com/",
+          "description": "Case simulator showing floats and StatTrak odds, plus trade-up tools.",
+          "use": "unboxing with float values"
+        },
+        {
+          "name": "CaseOpenSim",
+          "url": "https://caseopensim.com/",
+          "description": "Opens official cases and custom community case pools.",
+          "use": "custom case ideas"
+        },
+        {
+          "name": "Case Clicker Online",
+          "url": "https://case-clicker.com/",
+          "description": "Browser clicker game built around case opening, trade-ups and a virtual economy.",
+          "use": "a case-opening idle game"
+        }
+      ],
+      "short": "Case opening simulators"
+    },
+    {
+      "id": "stats",
+      "title": "Stats, demo review and ranked",
+      "intro": "Find out why you lost instead of guessing. Most of these read your Premier or FACEIT matches automatically.",
+      "adult": false,
+      "nofollowDefault": false,
+      "items": [
+        {
+          "name": "Leetify",
+          "url": "https://leetify.com/",
+          "description": "Automatic match analysis: aim, utility, positioning and 2D replays. Also flags banned players from your past games.",
+          "use": "finding your weakest skill"
+        },
+        {
+          "name": "Scope.gg",
+          "url": "https://scope.gg/",
+          "description": "Match analytics, 2D replay viewer and a tactics board.",
+          "use": "reviewing rounds in detail"
+        },
+        {
+          "name": "CSStats.gg",
+          "url": "https://csstats.gg/",
+          "description": "Any player's stats, Premier history and matches by Steam profile, plus ban tracking.",
+          "use": "checking teammates and opponents"
+        },
+        {
+          "name": "FACEIT",
+          "url": "https://www.faceit.com/",
+          "description": "Third-party matchmaking with its own anti-cheat and Elo levels 1–10.",
+          "use": "stricter competitive games"
+        },
+        {
+          "name": "CS Demo Manager",
+          "url": "https://cs-demo-manager.com/",
+          "description": "Free open-source desktop app to download, organise and analyse demos.",
+          "use": "keeping a demo library"
+        },
+        {
+          "name": "Subtick",
+          "url": "https://subtick.gg/",
+          "description": "Browser 2D demo viewer that fetches your matches.",
+          "use": "quick round replays"
+        },
+        {
+          "name": "RoundIQ",
+          "url": "https://roundiq.gg/",
+          "description": "Demo viewer with 2D, 3D and first-person playback.",
+          "use": "watching a round from any POV"
+        },
+        {
+          "name": "CSGOStats.gg",
+          "url": "https://csgostats.gg/",
+          "description": "Player profiles, match history and rank tracking.",
+          "use": "rank history over time"
+        },
+        {
+          "name": "Tracker.gg CS2",
+          "url": "https://tracker.gg/cs2",
+          "description": "Stats profiles and leaderboards from Tracker Network.",
+          "use": "overall career stats"
+        }
+      ],
+      "short": "Stats & demos"
+    },
+    {
+      "id": "lookup",
+      "title": "Steam ID, player lookup, cheater and smurf checkers",
+      "intro": "Look someone up before you trade with them, or after a game that felt off. These only read public data.",
+      "adult": false,
+      "nofollowDefault": false,
+      "items": [
+        {
+          "name": "STEAMID I/O",
+          "url": "https://steamid.io/",
+          "description": "Converts between SteamID, SteamID3, SteamID64 and custom profile URLs.",
+          "use": "getting a SteamID64"
+        },
+        {
+          "name": "SteamID.pro",
+          "url": "https://steamid.pro/",
+          "description": "Finds SteamID64, Account ID and invite links from any profile URL.",
+          "use": "quick ID lookups"
+        },
+        {
+          "name": "FindSteamID",
+          "url": "https://findsteamid.com/",
+          "description": "Steam ID lookup with past names and ban info.",
+          "use": "seeing old usernames"
+        },
+        {
+          "name": "AIMTRACER",
+          "url": "https://aimtracer.com/",
+          "description": "One lookup for Steam profile, FACEIT Elo and Leetify stats.",
+          "use": "a full player snapshot"
+        },
+        {
+          "name": "FACEIT Finder",
+          "url": "https://faceitfinder.com/",
+          "description": "Finds the FACEIT account linked to a Steam profile.",
+          "use": "checking someone's FACEIT level"
+        },
+        {
+          "name": "CSWatch",
+          "url": "https://cswatch.in/",
+          "description": "Scores accounts on age, hours and stats to flag likely smurfs and cheaters.",
+          "use": "\"is this guy legit?\""
+        },
+        {
+          "name": "Smurf Scanner",
+          "url": "https://smurfscanner.com/",
+          "description": "Smurf checker for CS2 and FACEIT accounts.",
+          "use": "spotting smurfs"
+        }
+      ],
+      "short": "Player lookup & cheaters"
+    },
+    {
+      "id": "practice",
+      "title": "Lineups, maps and practice",
+      "intro": "Learn smokes and flashes, plan strats and warm up properly.",
+      "adult": false,
+      "nofollowDefault": false,
+      "items": [
+        {
+          "name": "CSNADES.gg",
+          "url": "https://csnades.gg/",
+          "description": "Huge library of video grenade lineups, sorted by map, side and throw type.",
+          "use": "learning smokes and molotovs"
+        },
+        {
+          "name": "CS2Util",
+          "url": "https://cs2util.com/",
+          "description": "Lightweight 2D map with lineups you can check mid-match on your phone.",
+          "use": "quick lineup lookups"
+        },
+        {
+          "name": "Stratbook",
+          "url": "https://stratbook.pro/",
+          "description": "Interactive tactics board to draw strats and assign positions.",
+          "use": "planning with your team"
+        },
+        {
+          "name": "Refrag",
+          "url": "https://refrag.gg/",
+          "description": "In-game training platform with prefire, angle and crossfire drills.",
+          "use": "structured aim and map practice"
+        },
+        {
+          "name": "Aim Lab",
+          "url": "https://aimlab.gg/",
+          "description": "Free standalone aim trainer with tracking and flicking tasks.",
+          "use": "raw mouse control"
+        },
+        {
+          "name": "KovaaK's",
+          "url": "https://kovaak.com/",
+          "description": "Aim trainer with thousands of community scenarios.",
+          "use": "targeted aim routines"
+        },
+        {
+          "name": "CS2 Steam Workshop",
+          "url": "https://steamcommunity.com/workshop/browse/?appid=730",
+          "description": "Free practice maps: Aim Botz, recoil trainers, Yprac prefire routes and crosshair generators.",
+          "use": "offline practice maps"
+        }
+      ],
+      "short": "Lineups & practice"
+    },
+    {
+      "id": "team",
+      "title": "Teammates, coaching and servers",
+      "intro": "Stop solo-queueing, get feedback, or find a server to warm up on.",
+      "adult": false,
+      "nofollowDefault": false,
+      "items": [
+        {
+          "name": "CS2.TEAM",
+          "url": "https://cs2.team/",
+          "description": "Team finder: browse rosters that are recruiting or post your own profile.",
+          "use": "joining a team"
+        },
+        {
+          "name": "TeamTavern",
+          "url": "https://teamtavern.net/",
+          "description": "LFG board for duos, five-stacks and communities.",
+          "use": "finding a duo"
+        },
+        {
+          "name": "COYA",
+          "url": "https://www.coya.gg/",
+          "description": "Teammate finder that matches on rank, age and playstyle.",
+          "use": "like-minded teammates"
+        },
+        {
+          "name": "GameSenseLab",
+          "url": "https://gamesenselab.pro/",
+          "description": "Coaching and demo reviews, plus free crosshair, sensitivity and bind tools.",
+          "use": "getting a demo reviewed"
+        },
+        {
+          "name": "PRACC",
+          "url": "https://pracc.com/",
+          "description": "Find scrims for your team and practice servers.",
+          "use": "team practice"
+        },
+        {
+          "name": "CYBERSHOKE",
+          "url": "https://cybershoke.net/",
+          "description": "Community servers for deathmatch, retakes, duels, surf and KZ.",
+          "use": "warming up before Premier"
+        },
+        {
+          "name": "Xplay.gg",
+          "url": "https://xplay.gg/",
+          "description": "Community servers with many modes and challenges.",
+          "use": "retakes and DM"
+        },
+        {
+          "name": "CS2 Server Browser",
+          "url": "https://cs2browser.net/",
+          "description": "Community server list filterable by mode, location and ping.",
+          "use": "finding a surf or KZ server"
+        }
+      ],
+      "short": "Teammates, coaching & servers"
+    },
+    {
+      "id": "settings",
+      "title": "Crosshair, settings and configs",
+      "intro": "Copy what works, then make it yours.",
+      "adult": false,
+      "nofollowDefault": false,
+      "items": [
+        {
+          "name": "ProSettings.net",
+          "url": "https://prosettings.net/",
+          "description": "The standard database of pro sensitivities, crosshairs, resolutions and gear.",
+          "use": "copying a pro's setup"
+        },
+        {
+          "name": "CS2.app",
+          "url": "https://cs2.app/",
+          "description": "Visual crosshair editor that exports a share code or console commands.",
+          "use": "building a crosshair"
+        },
+        {
+          "name": "Total CS",
+          "url": "https://totalcsgo.com/",
+          "description": "Guides to launch options, console commands, binds, autoexec files and video settings.",
+          "use": "setting up an autoexec"
+        }
+      ],
+      "short": "Crosshair & settings"
+    },
+    {
+      "id": "status",
+      "title": "Steam status, game data and account safety",
+      "intro": "Is it the servers or is it you? And how to keep your account and inventory safe.",
+      "adult": false,
+      "nofollowDefault": false,
+      "items": [
+        {
+          "name": "SteamStat.us",
+          "url": "https://steamstat.us/",
+          "description": "Live status of CS2 matchmaking, Steam services and regional servers.",
+          "use": "checking if CS2 is down"
+        },
+        {
+          "name": "SteamDB CS2 charts",
+          "url": "https://steamdb.info/app/730/charts/",
+          "description": "Live and historical CS2 player counts.",
+          "use": "how many people are playing"
+        },
+        {
+          "name": "SteamDB patch notes",
+          "url": "https://steamdb.info/app/730/patchnotes/",
+          "description": "Every CS2 update as soon as it's pushed, including small ones Valve doesn't announce.",
+          "use": "tracking hidden changes"
+        },
+        {
+          "name": "Steam trade holds FAQ",
+          "url": "https://help.steampowered.com/en/faqs/view/4C27-4E1B-6BC7-8D37",
+          "description": "Valve's explanation of trade and market holds and Steam Guard.",
+          "use": "why your trade is on hold"
+        }
+      ],
+      "short": "Steam status & safety"
+    },
+    {
+      "id": "markets",
+      "title": "Skin marketplaces",
+      "intro": "Buy and sell skins. Fees, payouts and holds differ a lot, so compare before you list. Never log in through a link someone sent you.",
+      "adult": false,
+      "nofollowDefault": false,
+      "items": [
+        {
+          "name": "Steam Community Market",
+          "url": "https://steamcommunity.com/market/",
+          "description": "Valve's own market. Safe and simple, but money stays as Steam balance.",
+          "use": "quick sales to Steam wallet"
+        },
+        {
+          "name": "CSFloat",
+          "url": "https://csfloat.com/",
+          "description": "Peer-to-peer market with float, pattern and sticker filters.",
+          "use": "buying specific floats and patterns"
+        },
+        {
+          "name": "Skinport",
+          "url": "https://skinport.com/",
+          "description": "Large marketplace with cash payouts.",
+          "use": "selling skins for real money"
+        },
+        {
+          "name": "BUFF163",
+          "url": "https://buff.163.com/",
+          "description": "The biggest market by volume; its prices are the reference for many traders.",
+          "use": "checking real market prices"
+        },
+        {
+          "name": "DMarket",
+          "url": "https://dmarket.com/",
+          "description": "Marketplace with instant bot trades and several payment methods.",
+          "use": "instant trades"
+        },
+        {
+          "name": "Tradeit.gg",
+          "url": "https://tradeit.gg/",
+          "description": "Trade skins with bots or sell them instantly.",
+          "use": "swapping skins fast"
+        },
+        {
+          "name": "CS.MONEY",
+          "url": "https://cs.money/",
+          "description": "Long-running bot trading site and marketplace.",
+          "use": "trading up or down"
+        },
+        {
+          "name": "Swap.gg",
+          "url": "https://swap.gg/",
+          "description": "Skin trading site with an inventory value calculator.",
+          "use": "quick inventory valuations"
+        },
+        {
+          "name": "SkinBaron",
+          "url": "https://skinbaron.de/",
+          "description": "Long-running German marketplace with cash payouts.",
+          "use": "selling in the EU"
+        },
+        {
+          "name": "BitSkins",
+          "url": "https://bitskins.com/",
+          "description": "Veteran marketplace for CS2, Dota 2 and more.",
+          "use": "listing items with low fees"
+        },
+        {
+          "name": "Waxpeer",
+          "url": "https://waxpeer.com/",
+          "description": "Peer-to-peer market with automated trade fulfilment.",
+          "use": "fast P2P sales"
+        },
+        {
+          "name": "ShadowPay",
+          "url": "https://shadowpay.com/",
+          "description": "P2P trading with discounts below Steam prices.",
+          "use": "buying under Steam price"
+        },
+        {
+          "name": "White.market",
+          "url": "https://white.market/",
+          "description": "P2P skin market with low trading fees.",
+          "use": "low-fee trades"
+        },
+        {
+          "name": "Mannco.store",
+          "url": "https://mannco.store/",
+          "description": "Bot marketplace for CS2, TF2, Dota 2 and Rust items.",
+          "use": "multi-game inventories"
+        },
+        {
+          "name": "HaloSkins",
+          "url": "https://haloskins.com/",
+          "description": "Global P2P marketplace with several payment methods.",
+          "use": "cross-border trades"
+        },
+        {
+          "name": "Youpin898",
+          "url": "https://www.youpin898.com/",
+          "description": "Huge Chinese marketplace, also known for skin rentals.",
+          "use": "renting skins"
+        },
+        {
+          "name": "C5GAME",
+          "url": "https://www.c5game.com/",
+          "description": "One of the original Chinese skin trading platforms.",
+          "use": "Chinese market prices"
+        }
+      ],
+      "short": "Skin markets"
+    },
+    {
+      "id": "instant",
+      "title": "Bot trading and instant sell",
+      "intro": "Swap or cash out right away. Usually a bit less money than listing P2P, but no waiting.",
+      "adult": false,
+      "nofollowDefault": false,
+      "items": [
+        {
+          "name": "SkinsMonkey",
+          "url": "https://skinsmonkey.com/",
+          "description": "Bot trading site for quick skin swaps.",
+          "use": "trading one skin for another"
+        },
+        {
+          "name": "PirateSwap",
+          "url": "https://pirateswap.com/",
+          "description": "Bot trading geared to fast skin-for-skin swaps.",
+          "use": "instant swaps"
+        },
+        {
+          "name": "Skinflow",
+          "url": "https://skinflow.gg/",
+          "description": "Instant sell with several payout methods.",
+          "use": "cashing out fast"
+        },
+        {
+          "name": "Lis-Skins",
+          "url": "https://lis-skins.com/",
+          "description": "Instant sell and discounted skin purchases.",
+          "use": "quick sales"
+        },
+        {
+          "name": "Avan.market",
+          "url": "https://avan.market/",
+          "description": "Instant cash-out platform for liquid CS2 items.",
+          "use": "selling popular skins quickly"
+        },
+        {
+          "name": "Aim.market",
+          "url": "https://aim.market/",
+          "description": "Automated instant buy and sell.",
+          "use": "instant sales"
+        },
+        {
+          "name": "Skin.place",
+          "url": "https://skin.place/",
+          "description": "Instant selling and low-fee marketplace.",
+          "use": "selling for real money"
+        }
+      ],
+      "short": "Bot trading & instant sell"
+    },
+    {
+      "id": "prices",
+      "title": "Prices, investing and portfolio tracking",
+      "intro": "Know what something is worth, and whether a case or capsule is worth holding.",
+      "adult": false,
+      "nofollowDefault": false,
+      "items": [
+        {
+          "name": "Pricempire",
+          "url": "https://pricempire.com/",
+          "description": "Compares live prices for the same skin across dozens of markets.",
+          "use": "finding the cheapest listing"
+        },
+        {
+          "name": "SteamAnalyst",
+          "url": "https://steamanalyst.com/",
+          "description": "Price history, market comparisons and an inventory value checker.",
+          "use": "price trends over time"
+        },
+        {
+          "name": "CSMarketCap",
+          "url": "https://csmarketcap.com/",
+          "description": "Aggregated listings, portfolio tracking and a catalogue of agents, pins and charms.",
+          "use": "tracking your portfolio"
+        },
+        {
+          "name": "csfolder",
+          "url": "https://csfolder.com/",
+          "description": "Skin and sticker prices, charts and a portfolio tracker.",
+          "use": "price charts"
+        },
+        {
+          "name": "CSGOStocks",
+          "url": "https://csgostocks.de/",
+          "description": "Price history and drop-pool status for cases, capsules and skins.",
+          "use": "case and capsule investing"
+        },
+        {
+          "name": "CSROI",
+          "url": "https://csroi.com/",
+          "description": "Return-on-investment numbers for opening cases, capsules and Armory rewards.",
+          "use": "which case is \"worth\" opening"
+        },
+        {
+          "name": "LootSpectrum",
+          "url": "https://lootspectrum.com/",
+          "description": "Inventory value and a log of your own case openings and drops.",
+          "use": "tracking what you've unboxed"
+        },
+        {
+          "name": "CS2 Case Tracker",
+          "url": "https://cs2casetracker.com/",
+          "description": "How many cases people open per day, week and month.",
+          "use": "unboxing trends"
+        },
+        {
+          "name": "Steam Inventory Helper",
+          "url": "https://steaminventoryhelper.com/",
+          "description": "Browser extension that adds prices and bulk tools to Steam pages.",
+          "use": "selling lots of items at once"
+        }
+      ],
+      "short": "Prices & investing"
+    },
+    {
+      "id": "skintools",
+      "title": "Float checkers, skin databases and sticker tools",
+      "intro": "Inspect, look up and design skins before spending anything.",
+      "adult": false,
+      "nofollowDefault": false,
+      "items": [
+        {
+          "name": "CSFloat Checker",
+          "url": "https://csfloat.com/checker",
+          "description": "Paste an inspect link to get the exact float, paint seed and sticker wear.",
+          "use": "checking a skin before buying"
+        },
+        {
+          "name": "CS2 Stash",
+          "url": "https://csgostash.com/",
+          "description": "Visual catalogue of every finish, case, collection, sticker and agent.",
+          "use": "what's in a case or collection"
+        },
+        {
+          "name": "CSGOSKINS.GG",
+          "url": "https://csgoskins.gg/",
+          "description": "Item database with prices across markets, including music kits and agents.",
+          "use": "comparing prices per item"
+        },
+        {
+          "name": "CS2 Sticker Craft Simulator",
+          "url": "https://www.caseopeningsimulator.com/sticker-craft-simulator",
+          "description": "Free 3D editor to place, rotate and scrape stickers on any gun, then open the craft in-game.",
+          "use": "testing a craft before you apply it"
+        },
+        {
+          "name": "CS2 Inspects",
+          "url": "https://cs2inspects.com/",
+          "description": "Generate skins, knives and sticker combos to view on inspect servers.",
+          "use": "previewing combos in-game"
+        },
+        {
+          "name": "CSFloat Database",
+          "url": "https://csfloat.com/db",
+          "description": "Searchable index of skins by float rank, paint seed and stickers.",
+          "use": "finding the lowest-float copies"
+        },
+        {
+          "name": "CSBlueGem",
+          "url": "https://csbluegem.com/",
+          "description": "Case Hardened pattern data, seeds and sales history.",
+          "use": "checking a blue gem seed"
+        },
+        {
+          "name": "BlueGemLab",
+          "url": "https://bluegemlab.com/",
+          "description": "Blue gem pattern database with seed rankings.",
+          "use": "comparing blue gem patterns"
+        },
+        {
+          "name": "HLTV Skins",
+          "url": "https://www.hltv.org/skins",
+          "description": "Skin catalogue with prices, stats and pro players' inventories.",
+          "use": "what skins pros use"
+        },
+        {
+          "name": "CSGO Trader extension",
+          "url": "https://csgotrader.app/",
+          "description": "Free browser extension adding floats, Doppler phases and prices to Steam.",
+          "use": "safer Steam trading"
+        }
+      ],
+      "short": "Float, databases & stickers"
+    },
+    {
+      "id": "tradeups",
+      "title": "Trade-up calculators",
+      "intro": "Do the maths on a contract before you sign it.",
+      "adult": false,
+      "nofollowDefault": false,
+      "items": [
+        {
+          "name": "TradeUpSpy",
+          "url": "https://tradeupspy.com/",
+          "description": "Trade-up calculator with outcome odds, result floats and expected value.",
+          "use": "checking if a contract is profitable"
+        },
+        {
+          "name": "TradeUpLab",
+          "url": "https://tradeuplab.com/",
+          "description": "Contract simulator plus a list of scored trade-up recipes.",
+          "use": "finding trade-up ideas"
+        },
+        {
+          "name": "Oki.gg Trade-Up Calculator",
+          "url": "https://oki.gg/",
+          "description": "Trade-up calculator that also handles knife and glove contracts.",
+          "use": "Covert-to-knife contracts"
+        }
+      ],
+      "short": "Trade-up calculators"
+    },
+    {
+      "id": "extras",
+      "title": "Wallpapers, bots and extras",
+      "intro": "",
+      "adult": false,
+      "nofollowDefault": false,
+      "items": [
+        {
+          "name": "CSGOWallpapers.com",
+          "url": "https://csgowallpapers.com/",
+          "description": "Free 4K, ultrawide and phone wallpapers of CS2 skins and maps.",
+          "use": "a new desktop"
+        },
+        {
+          "name": "Top.gg",
+          "url": "https://top.gg/",
+          "description": "Directory of Discord bots, including CS2 stats and match bots.",
+          "use": "CS2 bots for your Discord"
+        }
+      ],
+      "short": "Wallpapers & extras"
+    },
+    {
+      "id": "community",
+      "title": "Community and forums",
+      "intro": "",
+      "adult": false,
+      "nofollowDefault": false,
+      "items": [
+        {
+          "name": "r/GlobalOffensive",
+          "url": "https://www.reddit.com/r/GlobalOffensive/",
+          "description": "The biggest CS subreddit: esports, updates, workshop maps and clips.",
+          "use": "discussion and news reactions"
+        },
+        {
+          "name": "Steam CS2 Discussions",
+          "url": "https://steamcommunity.com/app/730/discussions/",
+          "description": "Official Steam forums for bugs, feedback and trading posts.",
+          "use": "troubleshooting the game"
+        }
+      ],
+      "short": "Community"
+    },
+    {
+      "id": "gambling-reviews",
+      "title": "Case site reviews and comparisons (18+)",
+      "intro": "Check a site's reputation, odds and withdrawal record here before depositing anywhere.",
+      "adult": true,
+      "nofollowDefault": false,
+      "items": [
+        {
+          "name": "CaseLab",
+          "url": "https://caselab.gg/",
+          "description": "Reviews of CS2 case and gambling sites with RTP and house-edge studies and withdrawal tests.",
+          "use": "comparing sites before you deposit"
+        },
+        {
+          "name": "FlashyFlashy",
+          "url": "https://flashyflashy.com/",
+          "description": "Case site and casino reviews, CS2 guides and tools.",
+          "use": "site reviews and guides"
+        },
+        {
+          "name": "SkinLords",
+          "url": "https://skinlords.com/",
+          "description": "Ratings and reviews of dozens of CS2 gambling sites.",
+          "use": "user ratings of sites"
+        }
+      ],
+      "short": "Case site reviews (18+)"
+    },
+    {
+      "id": "case-sites",
+      "title": "Case opening and case battle sites (18+)",
+      "intro": "",
+      "adult": true,
+      "nofollowDefault": true,
+      "items": [
+        {
+          "name": "Key-Drop",
+          "url": "https://key-drop.com/",
+          "description": "Custom cases, case battles and upgrades.",
+          "nofollow": true
+        },
+        {
+          "name": "Hellcase",
+          "url": "https://hellcase.com/",
+          "description": "One of the oldest case sites, with themed cases and contracts.",
+          "nofollow": true
+        },
+        {
+          "name": "Clash.gg",
+          "url": "https://clash.gg/",
+          "description": "Focused on case battles in 1v1, 2v2 and group modes.",
+          "nofollow": true
+        },
+        {
+          "name": "Skin.Club",
+          "url": "https://skin.club/",
+          "description": "Custom cases, upgrades and community events.",
+          "nofollow": true
+        },
+        {
+          "name": "DatDrop",
+          "url": "https://datdrop.com/",
+          "description": "Case battles and upgrades.",
+          "nofollow": true
+        },
+        {
+          "name": "DaddySkins",
+          "url": "https://daddyskins.com/",
+          "description": "Cases and arena-style battles.",
+          "nofollow": true
+        },
+        {
+          "name": "CSGORoll",
+          "url": "https://csgoroll.com/",
+          "description": "Case battles, cases and other games.",
+          "nofollow": true
+        },
+        {
+          "name": "CSGOEmpire",
+          "url": "https://csgoempire.com/",
+          "description": "Roulette-style games and a skin marketplace.",
+          "nofollow": true
+        }
+      ],
+      "short": "Case & battle sites (18+)"
+    },
+    {
+      "id": "betting",
+      "title": "Esports betting odds (18+)",
+      "intro": "",
+      "adult": true,
+      "nofollowDefault": true,
+      "items": [
+        {
+          "name": "Tips.gg",
+          "url": "https://tips.gg/",
+          "description": "Compares bookmakers that cover CS2 matches.",
+          "nofollow": true
+        },
+        {
+          "name": "OddsPortal",
+          "url": "https://www.oddsportal.com/",
+          "description": "Odds comparison across bookmakers, including Counter-Strike.",
+          "nofollow": true
+        }
+      ],
+      "short": "Betting odds (18+)"
+    }
+  ]
+}

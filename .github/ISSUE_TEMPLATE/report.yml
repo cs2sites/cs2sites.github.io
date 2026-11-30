@@ -1,0 +1,29 @@
+name: Report or update a listing
+description: A listed site is broken, a scam, in the wrong category, or you own it and want it changed or removed.
+title: "[Report]: "
+body:
+  - type: input
+    id: url
+    attributes:
+      label: Listed site URL
+      placeholder: https://example.com
+    validations:
+      required: true
+  - type: dropdown
+    id: reason
+    attributes:
+      label: What's wrong?
+      options:
+        - The site is down or gone
+        - It's a scam, phishing or malware
+        - Wrong category or description
+        - I own it and want it changed
+        - I own it and want it removed
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: What should change? If you own the site, how can we verify it (for example a note on the site's contact page)?

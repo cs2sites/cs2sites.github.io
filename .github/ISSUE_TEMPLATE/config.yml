@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Browse the directory
+    url: https://cs2sites.github.io/
+    about: See every listed CS2 site before adding a new one.

@@ -1,0 +1,63 @@
+name: Build and publish
+
+# Rebuilds the directory and publishes it to GitHub Pages.
+# Also processes "[Add site]" issues: checks them, adds the site, and publishes.
+# Runs daily so comment and upvote counts stay fresh.
+# Submitted text is only ever treated as data (env vars, JSON); it is never run.
+on:
+  push:
+    branches: [main]
+  issues:
+    types: [opened, edited]
+  schedule:
+    - cron: "17 4 * * *"
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: site
+  cancel-in-progress: false
+
+jobs:
+  build:
+    if: github.event_name != 'issues' || (startsWith(github.event.issue.title, '[Add site]') && github.event.issue.state == 'open')
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      issues: write
+      discussions: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Check and add the submitted site
+        if: github.event_name == 'issues'
+        run: node add-site.mjs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REPO: ${{ github.repository }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+          ISSUE_BODY: ${{ github.event.issue.body }}
+          ISSUE_AUTHOR: ${{ github.event.issue.user.login }}
+      - name: Build the site into _site (pages, logos, counts, sitemap)
+        run: node build.mjs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

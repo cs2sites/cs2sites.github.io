@@ -1,0 +1,81 @@
+name: Add a site
+description: Add a Counter-Strike 2 website or tool to the CS2 Sites directory. Free, checked automatically, live in minutes.
+title: "[Add site]: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **CS2 Sites is an open directory** of Counter-Strike 2 websites and tools at https://cs2sites.github.io/. Anyone can add a site for free. Fill in this form and submit it: an automatic check runs, and if everything is fine the site goes live within a few minutes.
+
+        **Rules**
+        - **One listing per domain.** Other pages or subdomains of a site that's already listed can't be added.
+        - The site must be about CS2, load over HTTPS, and not redirect to another domain.
+        - No phishing, fake Steam logins, malware or "free skins" scams. Listings like that are removed and the account blocked.
+        - Up to 3 sites per person. Your GitHub account must be at least 7 days old.
+        - Gambling and betting sites go in the 18+ categories, and their links are marked nofollow.
+  - type: input
+    id: name
+    attributes:
+      label: Site name
+      description: 2–40 characters. Just the name, no slogans.
+      placeholder: e.g. CS2 Lineup Finder
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Website URL
+      description: The full https:// address. Usually the homepage.
+      placeholder: https://example.com
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options:
+        - "CS2 news, esports and tournaments"
+        - "CS2 case opening simulators"
+        - "Stats, demo review and ranked"
+        - "Steam ID, player lookup, cheater and smurf checkers"
+        - "Lineups, maps and practice"
+        - "Teammates, coaching and servers"
+        - "Crosshair, settings and configs"
+        - "Steam status, game data and account safety"
+        - "Skin marketplaces"
+        - "Bot trading and instant sell"
+        - "Prices, investing and portfolio tracking"
+        - "Float checkers, skin databases and sticker tools"
+        - "Trade-up calculators"
+        - "Wallpapers, bots and extras"
+        - "Community and forums"
+        - "Case site reviews and comparisons (18+)"
+        - "Case opening and case battle sites (18+)"
+        - "Esports betting odds (18+)"
+    validations:
+      required: true
+  - type: input
+    id: description
+    attributes:
+      label: Short description
+      description: 20–160 characters. What the site does, in plain words. No links.
+      placeholder: Free 2D map with grenade lineups you can check mid-match on your phone.
+    validations:
+      required: true
+  - type: input
+    id: use
+    attributes:
+      label: Use it for
+      description: Optional, up to 60 characters. Finishes the sentence "Use it for…"
+      placeholder: quick lineup lookups
+  - type: checkboxes
+    id: rules
+    attributes:
+      label: Confirm
+      options:
+        - label: This site is about Counter-Strike 2.
+          required: true
+        - label: It isn't phishing, a fake Steam login, malware or a "free skins" scam.
+          required: true
+        - label: This domain isn't already listed in the directory.
+          required: true
