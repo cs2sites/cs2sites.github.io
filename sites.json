@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29",
+  "updated": "2026-12-23",
   "categories": [
     {
       "id": "news",
@@ -305,6 +305,15 @@
           "url": "https://steamcommunity.com/workshop/browse/?appid=730",
           "description": "Free practice maps: Aim Botz, recoil trainers, Yprac prefire routes and crosshair generators.",
           "use": "offline practice maps"
+        },
+        {
+          "name": "nades.ai",
+          "url": "https://nades.ai/",
+          "description": "Smoke, flash, molotov and HE lineups from real pro matches, each with a video and the teams that throw it. Browse by map, side and team.",
+          "use": "learning the smokes pros throw",
+          "addedBy": "avichaiN",
+          "issue": 1,
+          "added": "2026-12-23"
         }
       ],
       "short": "Lineups & practice"
