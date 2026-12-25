@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-25",
   "categories": [
     {
       "id": "news",
@@ -804,6 +804,15 @@
           "url": "https://steamcommunity.com/app/730/discussions/",
           "description": "Official Steam forums for bugs, feedback and trading posts.",
           "use": "troubleshooting the game"
+        },
+        {
+          "name": "CS2Websites",
+          "url": "https://cs2websites.com/",
+          "description": "CS2 directory for skin sites, reviews and safety tools.",
+          "use": "finding and comparing CS2 services",
+          "addedBy": "TaczCS",
+          "issue": 2,
+          "added": "2026-12-25"
         }
       ],
       "short": "Community"
