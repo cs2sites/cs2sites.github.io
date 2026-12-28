@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-28",
   "categories": [
     {
       "id": "news",
@@ -97,6 +97,15 @@
           "url": "https://pickr.gg/",
           "description": "Free-to-play esports prediction game for CS2 matches with virtual coins and leaderboards.",
           "use": "free match predictions"
+        },
+        {
+          "name": "FragDraft",
+          "url": "https://fragdraft.win/",
+          "description": "Free CS2 fantasy: draft five pros for each event, score from their real matches and play in leagues. Event Pick'em too. No betting.",
+          "use": "fantasy drafts and Pick'em for CS2 events",
+          "addedBy": "stwic",
+          "issue": 3,
+          "added": "2026-12-28"
         }
       ],
       "short": "News & esports"
