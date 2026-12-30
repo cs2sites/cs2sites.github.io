@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-30",
   "categories": [
     {
       "id": "news",
@@ -671,6 +671,15 @@
           "url": "https://steaminventoryhelper.com/",
           "description": "Browser extension that adds prices and bulk tools to Steam pages.",
           "use": "selling lots of items at once"
+        },
+        {
+          "name": "cs2.sh",
+          "url": "https://cs2.sh/",
+          "description": "The price API for Counter-Strike 2. Live listings, bid and ask every ~5 minutes, OHLC history from 5m to 1d, and sale history back to 2013.",
+          "use": "CS2 skin prices and sale history",
+          "addedBy": "open-mesa",
+          "issue": 4,
+          "added": "2026-12-30"
         }
       ],
       "short": "Prices & investing"
